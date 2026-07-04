@@ -1,0 +1,6 @@
+<form>
+    <label>Пароль:</label>
+    <input type="password" minlength="8" required>
+
+    <button type="submit">Проверить</button>
+    </form>

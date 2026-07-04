@@ -1,0 +1,23 @@
+from django import forms
+
+class RegistrationForm(forms.Form)
+  name=forms.CharFiled(
+  label="Имя",
+  help_text="Введите ваше имя",
+  intial="Тимур"
+)
+
+  email=forms.EmailField(
+    label="Email",
+    help_text="Введите адрес электронной почты"
+)
+
+  birth_date=forms.DateFiled(
+     label="Дата рождения",
+     help_text="Выберите дату рождения"
+)
+
+resume = forms.FileField(
+   label="Резюме",
+   help_text="Загрузите файл резюме"
+)

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Чат</title>
+</head>
+<body>
+
+<h2>Мини чат</h2>
+
+<input type="text" id="message" placeholder="Введите сообщение">
+
+<button onclick="addMessage()">Отправить</button>
+
+<ul id="chat"></ul>
+
+<script>
+function addMessage() {
+    let text = document.getElementById("message").value;
+
+    if (text === "") {
+        alert("Введите сообщение!");
+        return;
+    }
+
+    let li = document.createElement("li");
+    li.innerText = text;
+
+    document.getElementById("chat").appendChild(li);
+
+    document.getElementById("message").value = "";
+}
+</script>
+
+</body>
+</html>
+
